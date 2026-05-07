@@ -15,10 +15,10 @@
 
 | Page | URL | Status |
 |------|-----|--------|
-| Landing Page | https://asunnyboy861.github.io/SoloCRM/ | ⏳ Pending |
-| Support | https://asunnyboy861.github.io/SoloCRM/support.html | ⏳ Pending |
-| Privacy Policy | https://asunnyboy861.github.io/SoloCRM/privacy.html | ⏳ Pending |
-| Terms of Use | https://asunnyboy861.github.io/SoloCRM/terms.html | ⏳ Pending (subscription app) |
+| Landing Page | https://asunnyboy861.github.io/SoloCRM/ | ✅ Active |
+| Support | https://asunnyboy861.github.io/SoloCRM/support.html | ✅ Active |
+| Privacy Policy | https://asunnyboy861.github.io/SoloCRM/privacy.html | ✅ Active |
+| Terms of Use | https://asunnyboy861.github.io/SoloCRM/terms.html | ✅ Active (subscription app) |
 
 ## Repository Structure
 
